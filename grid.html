@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styless.css" />
+
+    <title>Winc CSS Opdracht</title>
+
+    <style></style>
+  </head>
+  <body>
+    <script src="./data.json"></script>
+    <script>
+      function redirectToGrid() {
+        window.location.href = "./index.html";
+      }
+    </script>
+
+    <div class="container-main">
+      <div class="score-card-container">
+        <div class="result"><h3>Your Result</h3></div>
+        <div class="score"><h2>55</h2></div>
+        <div class="score-text">medium</div>
+        <div class="improvement">
+          work on your xxxx for an easier higher score
+        </div>
+      </div>
+      <div class="summary-container">
+        <h2>Summary</h2>
+        <div class="summary-reaction">
+          <img
+            class="img"
+            src="./assets/images/icon-reaction.svg"
+            alt="reaction icon"
+          />
+          <div class="reaction">
+            <h3>Reaction</h3>
+            <p><strong>80</strong> / 100</p>
+          </div>
+        </div>
+        <div class="summary-memory">
+          <img
+            class="img"
+            src="./assets/images/icon-memory.svg"
+            alt="memory icon"
+          />
+          <div class="memory">
+            <h3>Memory</h3>
+            <p><strong>60</strong> / 100</p>
+          </div>
+        </div>
+        <div class="summary-verbal">
+          <img
+            class="img"
+            src="./assets/images/icon-verbal.svg"
+            alt="verbal icon"
+          />
+          <div class="verbal">
+            <h3>Verbal</h3>
+            <p><strong>80</strong> / 100</p>
+          </div>
+        </div>
+        <div class="summary-visual">
+          <img
+            class="img"
+            src="./assets/images/icon-visual.svg"
+            alt="visual icon"
+          />
+          <div class="visual">
+            <h3>Visual</h3>
+            <p><strong>84</strong> / 100</p>
+          </div>
+        </div>
+        <div class="button">
+          <button class="continue-button" onclick="redirectToGrid()">
+            Flex-Box CSS
+          </button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
